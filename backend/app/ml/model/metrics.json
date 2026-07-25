@@ -1,0 +1,102 @@
+{
+  "category_model": {
+    "accuracy": 0.902,
+    "classification_report": {
+      "Access Request": {
+        "precision": 0.8125,
+        "recall": 1.0,
+        "f1-score": 0.896551724137931,
+        "support": 13.0
+      },
+      "Hardware": {
+        "precision": 1.0,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.5,
+        "support": 3.0
+      },
+      "Network": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2.0
+      },
+      "Password Reset": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 14.0
+      },
+      "Software": {
+        "precision": 0.8947368421052632,
+        "recall": 1.0,
+        "f1-score": 0.9444444444444444,
+        "support": 17.0
+      },
+      "VPN": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1-score": 0.6666666666666666,
+        "support": 2.0
+      },
+      "accuracy": 0.9019607843137255,
+      "macro avg": {
+        "precision": 0.7845394736842106,
+        "recall": 0.6388888888888888,
+        "f1-score": 0.6679438058748404,
+        "support": 51.0
+      },
+      "weighted avg": {
+        "precision": 0.8779024767801857,
+        "recall": 0.9019607843137255,
+        "f1-score": 0.8734129667192547,
+        "support": 51.0
+      }
+    },
+    "test_size": 51,
+    "train_size": 201
+  },
+  "priority_model": {
+    "accuracy": 0.9412,
+    "classification_report": {
+      "Critical": {
+        "precision": 1.0,
+        "recall": 0.8571428571428571,
+        "f1-score": 0.9230769230769231,
+        "support": 7.0
+      },
+      "High": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2.0
+      },
+      "Low": {
+        "precision": 0.9,
+        "recall": 1.0,
+        "f1-score": 0.9473684210526315,
+        "support": 27.0
+      },
+      "Medium": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 15.0
+      },
+      "accuracy": 0.9411764705882353,
+      "macro avg": {
+        "precision": 0.725,
+        "recall": 0.7142857142857143,
+        "f1-score": 0.7176113360323887,
+        "support": 51.0
+      },
+      "weighted avg": {
+        "precision": 0.907843137254902,
+        "recall": 0.9411764705882353,
+        "f1-score": 0.9223624672541081,
+        "support": 51.0
+      }
+    },
+    "test_size": 51,
+    "train_size": 201
+  }
+}

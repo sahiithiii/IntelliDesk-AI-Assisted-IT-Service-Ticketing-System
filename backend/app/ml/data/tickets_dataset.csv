@@ -1,0 +1,253 @@
+subject,description,category,priority
+App keeps crashing,"Outlook keeps crashing every time I try to open a large file, losing my work.",Software,Medium
+Remove access for offboarding,Please remove internal wiki access for an employee who left the company last week.,Access Request,Low
+New employee password setup,I'm a new hire and need my temporary Outlook password reset to something I can remember.,Password Reset,Medium
+Urgent Software issue,"Critical outage: Slack crashed for the whole team right before a client demo, urgent.",Software,Critical
+Locked out of my account,I typed my password wrong too many times and now I'm locked out of my Workday account. Can someone reset it?,Password Reset,Medium
+Database access needed,Need read access to the production database in internal wiki for reporting.,Access Request,Low
+License expired,My Zoom license shows expired even though I know it was renewed by the team.,Software,Low
+New system access needed,I was moved to a new team and need access provisioned to SAP.,Access Request,Low
+Forgot my password,I forgot my password for Outlook and the reset email never arrived. Please help.,Password Reset,Medium
+New system access needed,I was moved to a new team and need access provisioned to Snowflake.,Access Request,Low
+Access request for contractor,Our new contractor needs read-only access to Snowflake starting Monday.,Access Request,Low
+Wifi keeps dropping,"Office wifi keeps disconnecting every few minutes, affecting the whole team.",Network,Critical
+New system access needed,I was moved to a new team and need access provisioned to GitHub.,Access Request,Low
+Database access needed,Need read access to the production database in AWS Console for reporting.,Access Request,Low
+Account locked after vacation,I just got back from vacation and my SAP account is locked. Please unlock and reset password.,Password Reset,Medium
+Software running slow,"Chrome has become extremely slow to load since this week, taking minutes to start.",Software,Low
+Laptop screen cracked,"I accidentally cracked my laptop screen, need a repair or loaner device.",Hardware,Medium
+Update causing issues,"After the latest Chrome update, it freezes constantly and won't respond.",Software,Low
+Remove access for offboarding,Please remove Snowflake access for an employee who left the company last week.,Access Request,Low
+Network extremely slow,The network has been extremely slow all morning across multiple floors.,Network,Critical
+Printer not working,The office printer on the 3rd floor is jammed and won't print anything.,Hardware,Medium
+License expired,My Excel license shows expired even though I know it was renewed by the team.,Software,Low
+Access to shared mailbox,Requesting access to the shared support mailbox for Snowflake customer emails.,Access Request,Low
+Request folder permissions,Requesting access to the shared drive folder for the finance team project.,Access Request,Low
+Update causing issues,"After the latest Excel update, it freezes constantly and won't respond.",Software,Low
+Password expired,My password for Workday expired and I can't log in this morning. Need it reset ASAP.,Password Reset,Critical
+Access request for contractor,Our new contractor needs read-only access to GitHub starting Monday.,Access Request,Low
+Software installation needed,I need Zoom installed on my machine for a project starting next week.,Software,Low
+Software installation needed,I need Teams installed on my machine for a project starting next week.,Software,Low
+Elevated privileges request,Requesting elevated privileges on Snowflake to install approved tools.,Access Request,Low
+Urgent Hardware issue,"My laptop completely died before an important client deadline today, need urgent replacement.",Hardware,Critical
+Locked out of my account,I typed my password wrong too many times and now I'm locked out of my Salesforce account. Can someone reset it?,Password Reset,Medium
+New system access needed,I was moved to a new team and need access provisioned to Salesforce.,Access Request,Low
+Urgent Access Request issue,"Urgent: new hire starts today and has zero system access, blocking onboarding entirely.",Access Request,Critical
+Need software upgrade,Can IT upgrade my version of Excel to the latest release for compatibility?,Software,Low
+License expired,My Adobe Acrobat license shows expired even though I know it was renewed by the team.,Software,Low
+Cannot open file type,"I can't open .xlsx files anymore, Outlook gives an unexpected error.",Software,Low
+Request folder permissions,Requesting access to the shared drive folder for the finance team project.,Access Request,Low
+Need admin access,"Need admin access to SAP to complete my current project, manager approved.",Access Request,Low
+Locked out of my account,I typed my password wrong too many times and now I'm locked out of my SAP account. Can someone reset it?,Password Reset,Medium
+Software running slow,"Adobe Acrobat has become extremely slow to load since this week, taking minutes to start.",Software,Low
+Forgot my password,I forgot my password for VPN portal and the reset email never arrived. Please help.,Password Reset,Medium
+Need VPN access setup,I just switched teams and need VPN access configured for the new network segment.,VPN,High
+Account locked after vacation,I just got back from vacation and my Salesforce account is locked. Please unlock and reset password.,Password Reset,Medium
+New employee password setup,I'm a new hire and need my temporary Workday password reset to something I can remember.,Password Reset,Medium
+Cannot open file type,"I can't open .xlsx files anymore, Zoom gives an unexpected error.",Software,Low
+Cannot open file type,"I can't open .xlsx files anymore, Photoshop gives an unexpected error.",Software,Low
+Monitor not displaying,"My second monitor isn't displaying anything, cables seem fine, tried different ports.",Hardware,Medium
+Reset AD password,"HR asked me to reset my Active Directory password but I'm not sure how, can IT do it for me?",Password Reset,Medium
+Update causing issues,"After the latest Photoshop update, it freezes constantly and won't respond.",Software,Low
+Database access needed,Need read access to the production database in Jira for reporting.,Access Request,Low
+Reset AD password,"HR asked me to reset my Active Directory password but I'm not sure how, can IT do it for me?",Password Reset,Medium
+Cannot open file type,"I can't open .xlsx files anymore, Excel gives an unexpected error.",Software,Low
+Reset AD password,"HR asked me to reset my Active Directory password but I'm not sure how, can IT do it for me?",Password Reset,Medium
+Access request for contractor,Our new contractor needs read-only access to SAP starting Monday.,Access Request,Low
+License expired,My Slack license shows expired even though I know it was renewed by the team.,Software,Low
+Urgent Access Request issue,"Urgent: new hire starts today and has zero system access, blocking onboarding entirely.",Access Request,Critical
+Request folder permissions,Requesting access to the shared drive folder for the finance team project.,Access Request,Low
+Password expired,My password for Salesforce expired and I can't log in this morning. Need it reset ASAP.,Password Reset,Critical
+Database access needed,Need read access to the production database in Salesforce for reporting.,Access Request,Low
+Software installation needed,I need Slack installed on my machine for a project starting next week.,Software,Low
+Need admin access,"Need admin access to AWS Console to complete my current project, manager approved.",Access Request,Low
+Urgent Password Reset issue,"Entire team is locked out of Windows this morning, everyone needs access urgently.",Password Reset,Critical
+Need password reset,Can you reset my Workday password? I can't remember it and the self-service portal isn't working.,Password Reset,Medium
+New employee password setup,I'm a new hire and need my temporary SAP password reset to something I can remember.,Password Reset,Medium
+Urgent Password Reset issue,"Entire team is locked out of SAP this morning, everyone needs access urgently.",Password Reset,Critical
+Need software upgrade,Can IT upgrade my version of Slack to the latest release for compatibility?,Software,Low
+License expired,My Outlook license shows expired even though I know it was renewed by the team.,Software,Low
+Laptop won't turn on,"My laptop won't turn on at all, tried charging overnight and still nothing happens.",Hardware,Medium
+Urgent Access Request issue,"Urgent: new hire starts today and has zero system access, blocking onboarding entirely.",Access Request,Critical
+Forgot my password,I forgot my password for Okta and the reset email never arrived. Please help.,Password Reset,Medium
+VPN certificate expired,"Getting a certificate expired error when connecting to VPN, please renew or reissue.",VPN,High
+Urgent Network issue,"Complete network outage across all floors, whole office cannot work at all.",Network,Critical
+Password expired,My password for company laptop expired and I can't log in this morning. Need it reset ASAP.,Password Reset,Critical
+Server unreachable,"Our team can't reach the internal file server, it seems to be down for everyone.",Network,Critical
+Reset AD password,"HR asked me to reset my Active Directory password but I'm not sure how, can IT do it for me?",Password Reset,Medium
+Software installation needed,I need Outlook installed on my machine for a project starting next week.,Software,Low
+Locked out of my account,I typed my password wrong too many times and now I'm locked out of my Okta account. Can someone reset it?,Password Reset,Medium
+Application error message,"Getting a strange error code every time I launch Adobe Acrobat, screenshot attached.",Software,Low
+Application error message,"Getting a strange error code every time I launch Jira, screenshot attached.",Software,Low
+License expired,My Photoshop license shows expired even though I know it was renewed by the team.,Software,Low
+App keeps crashing,"Tableau keeps crashing every time I try to open a large file, losing my work.",Software,Medium
+Update causing issues,"After the latest Tableau update, it freezes constantly and won't respond.",Software,Low
+Application error message,"Getting a strange error code every time I launch Zoom, screenshot attached.",Software,Low
+Cannot open file type,"I can't open .xlsx files anymore, Adobe Acrobat gives an unexpected error.",Software,Low
+Reset AD password,"HR asked me to reset my Active Directory password but I'm not sure how, can IT do it for me?",Password Reset,Medium
+Need password reset,Can you reset my Salesforce password? I can't remember it and the self-service portal isn't working.,Password Reset,Medium
+Request folder permissions,Requesting access to the shared drive folder for the finance team project.,Access Request,Low
+Urgent VPN issue,"VPN outage is affecting everyone working remotely, production support cannot work at all.",VPN,Critical
+Database access needed,Need read access to the production database in SharePoint for reporting.,Access Request,Low
+Laptop overheating,My laptop is overheating and shutting down randomly during meetings.,Hardware,Medium
+Can't log into email,"I can't log into my company laptop email account, it says invalid credentials even though I'm sure it's right.",Password Reset,Medium
+Access to shared mailbox,Requesting access to the shared support mailbox for internal wiki customer emails.,Access Request,Low
+Forgot my password,I forgot my password for Workday and the reset email never arrived. Please help.,Password Reset,Medium
+Software running slow,"Teams has become extremely slow to load since this week, taking minutes to start.",Software,Low
+Need password reset,Can you reset my company laptop password? I can't remember it and the self-service portal isn't working.,Password Reset,Medium
+Urgent Password Reset issue,"Entire team is locked out of Outlook this morning, everyone needs access urgently.",Password Reset,Critical
+Can't log into email,"I can't log into my Outlook email account, it says invalid credentials even though I'm sure it's right.",Password Reset,Medium
+App keeps crashing,"Chrome keeps crashing every time I try to open a large file, losing my work.",Software,Medium
+Access to shared mailbox,Requesting access to the shared support mailbox for Jira customer emails.,Access Request,Low
+Locked out of my account,I typed my password wrong too many times and now I'm locked out of my Windows account. Can someone reset it?,Password Reset,Medium
+Access request for contractor,Our new contractor needs read-only access to AWS Console starting Monday.,Access Request,Low
+Request folder permissions,Requesting access to the shared drive folder for the finance team project.,Access Request,Low
+Database access needed,Need read access to the production database in Snowflake for reporting.,Access Request,Low
+Can't log into email,"I can't log into my Workday email account, it says invalid credentials even though I'm sure it's right.",Password Reset,Medium
+Update causing issues,"After the latest Slack update, it freezes constantly and won't respond.",Software,Low
+Application error message,"Getting a strange error code every time I launch Tableau, screenshot attached.",Software,Low
+Need new mouse,"My wireless mouse stopped responding, could I get a replacement from IT?",Hardware,Medium
+App keeps crashing,"Adobe Acrobat keeps crashing every time I try to open a large file, losing my work.",Software,Medium
+Can't log into email,"I can't log into my Okta email account, it says invalid credentials even though I'm sure it's right.",Password Reset,Medium
+Access request for contractor,Our new contractor needs read-only access to SharePoint starting Monday.,Access Request,Low
+Elevated privileges request,Requesting elevated privileges on SharePoint to install approved tools.,Access Request,Low
+Update causing issues,"After the latest Outlook update, it freezes constantly and won't respond.",Software,Low
+Need software upgrade,Can IT upgrade my version of Chrome to the latest release for compatibility?,Software,Low
+Access request for contractor,Our new contractor needs read-only access to internal wiki starting Monday.,Access Request,Low
+Remove access for offboarding,Please remove GitHub access for an employee who left the company last week.,Access Request,Low
+Access to shared mailbox,Requesting access to the shared support mailbox for Salesforce customer emails.,Access Request,Low
+Software installation needed,I need Tableau installed on my machine for a project starting next week.,Software,Low
+Remote access not working,"I'm traveling and can't get remote access through the VPN, getting authentication failed.",VPN,Critical
+Can't log into email,"I can't log into my Windows email account, it says invalid credentials even though I'm sure it's right.",Password Reset,Medium
+Cannot open file type,"I can't open .xlsx files anymore, Tableau gives an unexpected error.",Software,Low
+Request folder permissions,Requesting access to the shared drive folder for the finance team project.,Access Request,Low
+Cannot open file type,"I can't open .xlsx files anymore, Slack gives an unexpected error.",Software,Low
+Account locked after vacation,I just got back from vacation and my Windows account is locked. Please unlock and reset password.,Password Reset,Medium
+New system access needed,I was moved to a new team and need access provisioned to SharePoint.,Access Request,Low
+Need software upgrade,Can IT upgrade my version of Jira to the latest release for compatibility?,Software,Low
+Urgent VPN issue,"VPN outage is affecting everyone working remotely, production support cannot work at all.",VPN,Critical
+Remove access for offboarding,Please remove SAP access for an employee who left the company last week.,Access Request,Low
+Remove access for offboarding,Please remove Jira access for an employee who left the company last week.,Access Request,Low
+Access to shared mailbox,Requesting access to the shared support mailbox for AWS Console customer emails.,Access Request,Low
+Password expired,My password for SAP expired and I can't log in this morning. Need it reset ASAP.,Password Reset,Critical
+Forgot my password,I forgot my password for SAP and the reset email never arrived. Please help.,Password Reset,Medium
+Database access needed,Need read access to the production database in SAP for reporting.,Access Request,Low
+License expired,My Teams license shows expired even though I know it was renewed by the team.,Software,Low
+License expired,My Tableau license shows expired even though I know it was renewed by the team.,Software,Low
+Cannot access shared drive,"I can't access the shared network drive, getting a network path not found error.",Network,High
+Application error message,"Getting a strange error code every time I launch Excel, screenshot attached.",Software,Low
+Access request for contractor,Our new contractor needs read-only access to Salesforce starting Monday.,Access Request,Low
+Urgent Software issue,"Critical outage: Zoom crashed for the whole team right before a client demo, urgent.",Software,Critical
+Software installation needed,I need Chrome installed on my machine for a project starting next week.,Software,Low
+Software running slow,"Zoom has become extremely slow to load since this week, taking minutes to start.",Software,Low
+Elevated privileges request,Requesting elevated privileges on internal wiki to install approved tools.,Access Request,Low
+New employee password setup,I'm a new hire and need my temporary VPN portal password reset to something I can remember.,Password Reset,Medium
+Can't log into email,"I can't log into my Salesforce email account, it says invalid credentials even though I'm sure it's right.",Password Reset,Medium
+Elevated privileges request,Requesting elevated privileges on Jira to install approved tools.,Access Request,Low
+Can't log into email,"I can't log into my SAP email account, it says invalid credentials even though I'm sure it's right.",Password Reset,Medium
+Access to shared mailbox,Requesting access to the shared support mailbox for GitHub customer emails.,Access Request,Low
+Software installation needed,I need Excel installed on my machine for a project starting next week.,Software,Low
+License expired,My Jira license shows expired even though I know it was renewed by the team.,Software,Low
+Need software upgrade,Can IT upgrade my version of Photoshop to the latest release for compatibility?,Software,Low
+Need software upgrade,Can IT upgrade my version of Teams to the latest release for compatibility?,Software,Low
+Software running slow,"Outlook has become extremely slow to load since this week, taking minutes to start.",Software,Low
+Account locked after vacation,I just got back from vacation and my company laptop account is locked. Please unlock and reset password.,Password Reset,Medium
+Need password reset,Can you reset my Windows password? I can't remember it and the self-service portal isn't working.,Password Reset,Medium
+Need admin access,"Need admin access to GitHub to complete my current project, manager approved.",Access Request,Low
+Software installation needed,I need Photoshop installed on my machine for a project starting next week.,Software,Low
+Keyboard keys not working,"Several keys on my laptop keyboard stopped working, need a replacement or repair.",Hardware,Medium
+Urgent Network issue,"Complete network outage across all floors, whole office cannot work at all.",Network,Critical
+New system access needed,I was moved to a new team and need access provisioned to AWS Console.,Access Request,Low
+Forgot my password,I forgot my password for company laptop and the reset email never arrived. Please help.,Password Reset,Medium
+Docking station not working,My docking station isn't charging my laptop or connecting to external monitors.,Hardware,Medium
+Access to shared mailbox,Requesting access to the shared support mailbox for SharePoint customer emails.,Access Request,Low
+Software running slow,"Photoshop has become extremely slow to load since this week, taking minutes to start.",Software,Low
+Application error message,"Getting a strange error code every time I launch Slack, screenshot attached.",Software,Low
+VPN client won't install,The VPN client fails to install on my new laptop with a certificate error.,VPN,High
+Elevated privileges request,Requesting elevated privileges on GitHub to install approved tools.,Access Request,Low
+Update causing issues,"After the latest Adobe Acrobat update, it freezes constantly and won't respond.",Software,Low
+Need admin access,"Need admin access to Snowflake to complete my current project, manager approved.",Access Request,Low
+New employee password setup,I'm a new hire and need my temporary company laptop password reset to something I can remember.,Password Reset,Medium
+Cannot open file type,"I can't open .xlsx files anymore, Teams gives an unexpected error.",Software,Low
+Reset AD password,"HR asked me to reset my Active Directory password but I'm not sure how, can IT do it for me?",Password Reset,Medium
+Internet not working,The internet connection in our whole office wing has been down for an hour.,Network,Critical
+Need software upgrade,Can IT upgrade my version of Outlook to the latest release for compatibility?,Software,Low
+Need password reset,Can you reset my Okta password? I can't remember it and the self-service portal isn't working.,Password Reset,Medium
+Application error message,"Getting a strange error code every time I launch Outlook, screenshot attached.",Software,Low
+Need admin access,"Need admin access to Salesforce to complete my current project, manager approved.",Access Request,Low
+VPN disconnects randomly,"My VPN connection keeps dropping every 10 minutes while working remotely, very disruptive.",VPN,Critical
+Urgent Software issue,"Critical outage: Zoom crashed for the whole team right before a client demo, urgent.",Software,Critical
+Account locked after vacation,I just got back from vacation and my Workday account is locked. Please unlock and reset password.,Password Reset,Medium
+Urgent Hardware issue,"My laptop completely died before an important client deadline today, need urgent replacement.",Hardware,Critical
+App keeps crashing,"Zoom keeps crashing every time I try to open a large file, losing my work.",Software,Medium
+Reset AD password,"HR asked me to reset my Active Directory password but I'm not sure how, can IT do it for me?",Password Reset,Medium
+App keeps crashing,"Slack keeps crashing every time I try to open a large file, losing my work.",Software,Medium
+Application error message,"Getting a strange error code every time I launch Photoshop, screenshot attached.",Software,Low
+Update causing issues,"After the latest Teams update, it freezes constantly and won't respond.",Software,Low
+Remove access for offboarding,Please remove AWS Console access for an employee who left the company last week.,Access Request,Low
+Database access needed,Need read access to the production database in GitHub for reporting.,Access Request,Low
+Password expired,My password for Outlook expired and I can't log in this morning. Need it reset ASAP.,Password Reset,Critical
+DNS resolution failing,"Getting DNS errors trying to reach internal sites, external sites work fine.",Network,High
+Access request for contractor,Our new contractor needs read-only access to Jira starting Monday.,Access Request,Low
+Working from home VPN issue,"Can't connect to the office VPN from home network, error code 809.",VPN,High
+New employee password setup,I'm a new hire and need my temporary Okta password reset to something I can remember.,Password Reset,Medium
+Application error message,"Getting a strange error code every time I launch Chrome, screenshot attached.",Software,Low
+Elevated privileges request,Requesting elevated privileges on SAP to install approved tools.,Access Request,Low
+Need password reset,Can you reset my Outlook password? I can't remember it and the self-service portal isn't working.,Password Reset,Medium
+Need admin access,"Need admin access to SharePoint to complete my current project, manager approved.",Access Request,Low
+Account locked after vacation,I just got back from vacation and my Outlook account is locked. Please unlock and reset password.,Password Reset,Medium
+Software running slow,"Jira has become extremely slow to load since this week, taking minutes to start.",Software,Low
+App keeps crashing,"Photoshop keeps crashing every time I try to open a large file, losing my work.",Software,Medium
+Need software upgrade,Can IT upgrade my version of Adobe Acrobat to the latest release for compatibility?,Software,Low
+Need software upgrade,Can IT upgrade my version of Tableau to the latest release for compatibility?,Software,Low
+Urgent VPN issue,"VPN outage is affecting everyone working remotely, production support cannot work at all.",VPN,Critical
+Software running slow,"Excel has become extremely slow to load since this week, taking minutes to start.",Software,Low
+Need password reset,Can you reset my SAP password? I can't remember it and the self-service portal isn't working.,Password Reset,Medium
+App keeps crashing,"Teams keeps crashing every time I try to open a large file, losing my work.",Software,Medium
+Password expired,My password for VPN portal expired and I can't log in this morning. Need it reset ASAP.,Password Reset,Critical
+Cannot open file type,"I can't open .xlsx files anymore, Jira gives an unexpected error.",Software,Low
+Update causing issues,"After the latest Jira update, it freezes constantly and won't respond.",Software,Low
+Request folder permissions,Requesting access to the shared drive folder for the finance team project.,Access Request,Low
+Forgot my password,I forgot my password for Salesforce and the reset email never arrived. Please help.,Password Reset,Medium
+Remove access for offboarding,Please remove SharePoint access for an employee who left the company last week.,Access Request,Low
+Can't connect to VPN,"Can't connect to VPN from home, it keeps timing out at 90% connection. I need it for work today.",VPN,Critical
+No network connection at desk,"My desk has no network connection, ethernet cable seems fine but no lights on the port.",Network,High
+Urgent Hardware issue,"My laptop completely died before an important client deadline today, need urgent replacement.",Hardware,Critical
+App keeps crashing,"Excel keeps crashing every time I try to open a large file, losing my work.",Software,Medium
+Password expired,My password for Windows expired and I can't log in this morning. Need it reset ASAP.,Password Reset,Critical
+App keeps crashing,"Jira keeps crashing every time I try to open a large file, losing my work.",Software,Medium
+Urgent Network issue,"Complete network outage across all floors, whole office cannot work at all.",Network,Critical
+Password expired,My password for Okta expired and I can't log in this morning. Need it reset ASAP.,Password Reset,Critical
+Battery not holding charge,"My laptop battery drains extremely fast, dies within an hour even when full.",Hardware,Medium
+New system access needed,I was moved to a new team and need access provisioned to Jira.,Access Request,Low
+Guest wifi not working,Guest wifi network isn't working for visitors in the conference room.,Network,High
+Can't log into email,"I can't log into my VPN portal email account, it says invalid credentials even though I'm sure it's right.",Password Reset,Medium
+Access to shared mailbox,Requesting access to the shared support mailbox for SAP customer emails.,Access Request,Low
+Requesting new laptop,"My laptop is 5 years old and very slow, requesting a replacement for better performance.",Hardware,Medium
+Software installation needed,I need Adobe Acrobat installed on my machine for a project starting next week.,Software,Low
+Need admin access,"Need admin access to internal wiki to complete my current project, manager approved.",Access Request,Low
+Reset AD password,"HR asked me to reset my Active Directory password but I'm not sure how, can IT do it for me?",Password Reset,Medium
+Elevated privileges request,Requesting elevated privileges on Salesforce to install approved tools.,Access Request,Low
+New system access needed,I was moved to a new team and need access provisioned to internal wiki.,Access Request,Low
+Locked out of my account,I typed my password wrong too many times and now I'm locked out of my Outlook account. Can someone reset it?,Password Reset,Medium
+Remove access for offboarding,Please remove Salesforce access for an employee who left the company last week.,Access Request,Low
+Elevated privileges request,Requesting elevated privileges on AWS Console to install approved tools.,Access Request,Low
+VPN slow speeds,"VPN connection is extremely slow today, taking forever to load internal tools.",VPN,Critical
+Software running slow,"Tableau has become extremely slow to load since this week, taking minutes to start.",Software,Low
+Update causing issues,"After the latest Zoom update, it freezes constantly and won't respond.",Software,Low
+New employee password setup,I'm a new hire and need my temporary Windows password reset to something I can remember.,Password Reset,Medium
+Software installation needed,I need Jira installed on my machine for a project starting next week.,Software,Low
+Cannot open file type,"I can't open .xlsx files anymore, Chrome gives an unexpected error.",Software,Low
+Need admin access,"Need admin access to Jira to complete my current project, manager approved.",Access Request,Low
+Application error message,"Getting a strange error code every time I launch Teams, screenshot attached.",Software,Low
+Request folder permissions,Requesting access to the shared drive folder for the finance team project.,Access Request,Low
+Account locked after vacation,I just got back from vacation and my Okta account is locked. Please unlock and reset password.,Password Reset,Medium
+Software running slow,"Slack has become extremely slow to load since this week, taking minutes to start.",Software,Low
+Locked out of my account,I typed my password wrong too many times and now I'm locked out of my company laptop account. Can someone reset it?,Password Reset,Medium
+Need software upgrade,Can IT upgrade my version of Zoom to the latest release for compatibility?,Software,Low
+License expired,My Chrome license shows expired even though I know it was renewed by the team.,Software,Low
+New employee password setup,I'm a new hire and need my temporary Salesforce password reset to something I can remember.,Password Reset,Medium
+Account locked after vacation,I just got back from vacation and my VPN portal account is locked. Please unlock and reset password.,Password Reset,Medium
+Need password reset,Can you reset my VPN portal password? I can't remember it and the self-service portal isn't working.,Password Reset,Medium
+Locked out of my account,I typed my password wrong too many times and now I'm locked out of my VPN portal account. Can someone reset it?,Password Reset,Medium
+Forgot my password,I forgot my password for Windows and the reset email never arrived. Please help.,Password Reset,Medium
