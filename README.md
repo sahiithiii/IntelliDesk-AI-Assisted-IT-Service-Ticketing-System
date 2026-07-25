@@ -1,6 +1,6 @@
 # IntelliDesk — AI-Assisted IT Service Ticketing System
 
-A ServiceNow-style IT helpdesk platform that automatically categorizes, prioritizes, and
+An IT helpdesk platform that automatically categorizes, prioritizes, and
 routes support tickets using NLP, with role-based dashboards for employees, IT agents, and
 admins, plus SLA tracking and auto-escalation.
 
